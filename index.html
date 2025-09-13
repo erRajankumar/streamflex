@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StreamFlix — HTML & CSS Clone</title>
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">StreamFlix</div>
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#">TV Shows</a>
+        <a href="#">Movies</a>
+        <a href="#">Latest</a>
+      </nav>
+      <div class="header-actions">
+        <a class="sign-in" href="#">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Unlimited movies, TV shows, and more.</h1>
+          <p>Watch anywhere. Cancel anytime.</p>
+
+          <form class="email-form" onsubmit="return false;">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" placeholder="Enter your email" required>
+            <button type="submit">Get Started →</button>
+          </form>
+        </div>
+
+        <div class="hero-art">
+          
+          <div class="poster">
+            <div class="poster-play">▶</div>
+            <div class="poster-label">Featured</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="features container">
+      <div class="card">
+        <div class="card-media"></div>
+        <h3>Watch on any device</h3>
+        <p>Stream on your phone, tablet, laptop, and TV without limits.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-media"></div>
+        <h3>Download and go</h3>
+        <p>Download your favourites and watch offline.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-media"></div>
+        <h3>Personalized</h3>
+        <p>Get suggestions tailored to your tastes.</p>
+      </div>
+    </section>
+
+    
+    <section class="cta-band">
+      <div class="container">
+        <h2>Ready to watch? Enter your email to create or restart your membership.</h2>
+        <form class="email-form compact" onsubmit="return false;">
+          <label class="sr-only" for="email2">Email</label>
+          <input id="email2" type="email" placeholder="Email address" required>
+          <button type="submit">Get Started</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Questions?</h4>
+        <p>Call 000-800-000-0000</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">FAQ</a>
+        <a href="#">Help Center</a>
+        <a href="#">Account</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+
+      <div class="copyright">© 2025 StreamFlix</div>
+    </div>
+  </footer>
+</body>
+</html>
